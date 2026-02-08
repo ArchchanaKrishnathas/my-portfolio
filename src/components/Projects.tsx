@@ -1,5 +1,6 @@
 import React from 'react';
-import { ExternalLink, Github, Calendar } from 'lucide-react';
+// import { ExternalLink, Github, Calendar } from 'lucide-react';
+import { Github, Calendar } from 'lucide-react';
 
 const Projects: React.FC = () => {
   const projects = [
